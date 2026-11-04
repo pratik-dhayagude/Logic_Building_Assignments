@@ -11,6 +11,6 @@ Key Objectives
 	•	Build a strong foundation for advanced programming topics
 
 Technologies Used
-	•	C Programming Language
+	•	C Programming Language.
 	•	GCC Compiler.
 	•	Linux/Unix Environment.
