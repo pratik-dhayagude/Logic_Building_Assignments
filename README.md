@@ -8,7 +8,7 @@ Key Objectives
 	•	Improve logical thinking and problem-solving ability
 	•	Practice basic to intermediate C programming concepts
 	•	Understand control structures, loops, arrays, and functions
-	•	Build a strong foundation for advanced programming topics
+	•	Build a strong foundation for advanced programming topics.
 
 Technologies Used
 	•	C Programming Language.
